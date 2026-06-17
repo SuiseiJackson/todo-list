@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的待办清单</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="todo-panel" aria-labelledby="app-title">
+      <div class="title-row">
+        <div>
+          <p class="eyebrow">My First GitHub Project</p>
+          <h1 id="app-title">我的待办清单</h1>
+        </div>
+        <div class="date-box" id="todayText" aria-label="今天日期"></div>
+      </div>
+
+      <form class="todo-form" id="todoForm">
+        <label class="sr-only" for="todoInput">输入待办事项</label>
+        <input id="todoInput" type="text" placeholder="写下一件想完成的事..." autocomplete="off" maxlength="50">
+        <button type="submit">添加</button>
+      </form>
+
+      <div class="toolbar" aria-label="筛选待办事项">
+        <button class="filter active" type="button" data-filter="all">全部</button>
+        <button class="filter" type="button" data-filter="active">未完成</button>
+        <button class="filter" type="button" data-filter="completed">已完成</button>
+      </div>
+
+      <ul class="todo-list" id="todoList" aria-live="polite"></ul>
+
+      <div class="summary">
+        <span id="countText">0 件待办</span>
+        <button class="clear-btn" id="clearCompleted" type="button">清除已完成</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
